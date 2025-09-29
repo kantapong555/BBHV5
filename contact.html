@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BinBeHavior Contact</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+      <h1>BBHV</h1>
+      <nav class="menu-bar">
+          <a href="index.html" class="active">Home</a>
+          <a href="scan.html">Scan</a>
+          <a href="contact.html">Contact</a> 
+      </nav>
+  </header>
+
+  <!-- Contact Section -->
+  <main class="contact-page">
+    <h1>ติดต่อเรา</h1>
+    <p>หากมีคำถามหรือข้อเสนอแนะ สามารถส่งข้อความหาทีมงานได้ที่นี่</p>
+
+    <!-- Contact Form -->
+    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="000ff9a7-5b58-4f64-a342-3cb6c59c27b0">
+      <input type="text" name="name" placeholder="ชื่อของคุณ" required>
+      <input type="email" name="email" placeholder="อีเมลของคุณ" required>
+      <textarea name="message" rows="5" placeholder="พิมพ์ข้อความ..." required></textarea>
+      <button type="submit" class="send-btn">ส่งข้อความ</button>
+    </form>
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <h2>ข้อมูลการติดต่อ</h2>
+      <p>📧 อีเมล: kantapong00002@pcshsloei.ac.th</p>
+      <p>📞 โทร: 02-123-4567</p>
+      <p>📍 ที่อยู่: หมู่ 13 ตำบล ดงลิง อำเภอ กมลาไสย จังหวัด กาฬสินธุ์ </p>
+    </div>
+
+    <!-- Google Map -->
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3830.2225424050202!2d103.64558920974106!3d16.260360884382333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x313d51005a1061ff%3A0xf8ee096dc1be67e0!2z4LmC4Lij4LiH4LmA4Lij4Li14Lii4LiZ4Lin4Li04LiX4Lii4Liy4Lio4Liy4Liq4LiV4Lij4LmM4LiI4Li44Lis4Liy4Lig4Lij4LiT4Lij4Liy4LiK4Lin4Li04LiX4Lii4Liy4Lil4Lix4LiiIOC4geC4suC4rOC4quC4tOC4meC4mOC4uOC5jA!5e0!3m2!1sth!2sth!4v1759052060695!5m2!1sth!2sth" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </main>
+</body>
+</html>

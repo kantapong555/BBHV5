@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Mali:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Slab&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@media (max-width: 768px) {
+    .group-bin {
+        flex-direction: column;
+        align-items: center; /* ให้ถังอยู่กลาง */
+    }
+    .group-bin .bin {
+        width: 90%; /* ปรับกว้างเต็มจอ */
+    }
+}
+
+
+/* พื้นหลัง */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto Slab", serif;
+  background: linear-gradient(135deg, #37d5d6, #36096d);
+  color: white;
+  text-align: center;
+}
+
+/* Navbar */
+header {
+    border: none;
+    border-radius: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    padding: 0 5%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width:100%;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(3px);
+    z-index: 999;
+}
+
+header h4 {
+    font-size: 40px;
+}
+
+header .menu-bar {
+    display: flex;
+    gap: 30px;
+    margin-right: 100px;
+}
+
+header .menu-bar a {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 99px;
+    color: rgb(132, 0, 255);
+    transition: 0.31452954s;
+}
+
+header .menu-bar a:hover {
+    background-color: #464646;
+}
+
+header .menu-bar:hover > a:not(:hover) {
+    background: none;
+}
+
+/* Scan Page */
+
+
+/* Container */
+.scan-container {
+  margin-top: 120px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;  /* จัดกึ่งกลาง */
+  justify-content: center;
+}
+
+/* Title */
+.scan-container h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.scan-container .subtitle {
+  font-size: 1rem;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+/* ปุ่มสวยๆ */
+button {
+  border: none;
+  border-radius: 25px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: #ffffff;
+  color: #36096d;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: #f0f0f0;
+  transform: scale(1.05);
+}
+
+.btn-secondary {
+  margin-top: 12px;
+  background: #37d5d6;
+  color: white;
+  font-weight: 500;
+}
+
+.btn-secondary:hover {
+  background: #2bb0b2;
+  transform: scale(1.05);
+}
+
+/* กล้อง */
+.camera {
+  display: flex;
+  flex-direction: column; /* ปุ่มอยู่ใต้ video */
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+#video {
+  width: 90%;
+  max-width: 400px;
+  border-radius: 16px;
+  border: 3px solid white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Canvas */
+#canvas {
+  display: block;
+  margin: 20px auto;
+  max-width: 400px;
+  border-radius: 12px;
+  border: 2px solid #fff;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* ผลลัพธ์ */
+#result {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+#video, #canvas {
+  width: 90%;
+  max-width: 400px;
+  border-radius: 16px;
+  border: 3px solid white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}

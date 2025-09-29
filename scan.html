@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BinBehavior Scan</title>
+    <link rel="stylesheet" href="scan.css">
+</head>
+<body>
+    <!--navigation-->
+    <header>
+        <h1>BBHV</h1>
+        <nav class="menu-bar">
+            <a href="index.html" class="active">Home</a>
+            <a href="scan.html">Scan</a>
+            <a href="contact.html">Contact</a> 
+        </nav>
+    </header>
+    <main class="scan-container">
+    <h2>สแกนขยะของคุณ</h2>
+
+    <!-- ปุ่มเปิดกล้อง -->
+    <button id="start-scan">เริ่มสแกน</button>
+
+    <!-- กล้อง -->
+    <div class="camera">
+      <video id="video" autoplay playsinline></video>
+      <button id="capture">ถ่ายรูป</button>
+    </div>
+
+    <!-- ผลลัพธ์รูปถ่าย -->
+    <canvas id="canvas"></canvas>
+    <div id="result"></div>
+  </main>
+
+<script src="main.js"></script>
+</body>
+</html>
